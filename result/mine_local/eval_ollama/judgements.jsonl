@@ -1,0 +1,75 @@
+{"doc": 1, "q": 1, "verdict": 1, "top_nodes": ["Butterfly", "adult", "life cycle", "essay", "egg", "larva", "third stage", "Female butterflies"]}
+{"doc": 1, "q": 2, "verdict": 1, "top_nodes": ["Female butterflies", "host plants", "under", "Butterflies", "eggs", "butterfly eggs", "Birds", "egg"]}
+{"doc": 1, "q": 3, "verdict": 1, "top_nodes": ["under", "Female butterflies", "butterfly eggs", "egg", "host plants", "eggs", "Butterflies", "process"]}
+{"doc": 1, "q": 4, "verdict": 1, "top_nodes": ["butterfly eggs", "process", "egg", "species of butterfly", "Female butterflies", "eggs", "essay", "Butterfly"]}
+{"doc": 1, "q": 5, "verdict": 1, "top_nodes": ["Caterpillars", "butterfly", "caterpillar", "predators", "Reptiles", "hairs", "larvae", "spines"]}
+{"doc": 1, "q": 6, "verdict": 1, "top_nodes": ["Caterpillars", "leaves", "predators", "twigs", "hairs", "spines", "Reptiles", "Birds"]}
+{"doc": 1, "q": 7, "verdict": 0, "top_nodes": ["hairs", "spines", "Caterpillars", "predators", "twigs", "leaves", "caterpillar", "molting"]}
+{"doc": 1, "q": 8, "verdict": 1, "top_nodes": ["Caterpillars", "predators", "twigs", "leaves", "hairs", "spines", "butterfly eggs", "caterpillar"]}
+{"doc": 1, "q": 9, "verdict": 0, "top_nodes": ["caterpillar", "Caterpillars", "twigs", "leaves", "predators", "hairs", "spines", "Butterflies"]}
+{"doc": 1, "q": 10, "verdict": 0, "top_nodes": ["caterpillar", "leaves", "twigs", "hairs", "spines", "Caterpillars", "predators", "Reptiles"]}
+{"doc": 1, "q": 11, "verdict": 0, "top_nodes": ["caterpillar", "metamorphosis", "chrysalis", "Caterpillars", "Butterfly", "twigs", "spines", "predators"]}
+{"doc": 1, "q": 12, "verdict": 1, "top_nodes": ["metamorphosis", "Butterfly", "Caterpillars", "spines", "hairs", "predators", "twigs", "leaves"]}
+{"doc": 1, "q": 13, "verdict": 1, "top_nodes": ["adult", "butterfly", "adult butterfly", "essay", "Butterfly", "third stage", "Female butterflies", "life cycle"]}
+{"doc": 1, "q": 14, "verdict": 1, "top_nodes": ["proboscis", "Birds", "Female butterflies", "Reptiles", "adult", "Other insects", "Butterflies", "adult butterfly"]}
+{"doc": 1, "q": 15, "verdict": 1, "top_nodes": ["Butterflies", "Birds", "Other insects", "Reptiles", "Butterfly", "caterpillar", "proboscis", "Female butterflies"]}
+{"doc": 2, "q": 1, "verdict": 1, "top_nodes": ["urban legends", "modern folklore", "essay", "These tales", "Hook Man", "Modern Folklore", "Urban Legends", "supernatural or paranormal"]}
+{"doc": 2, "q": 2, "verdict": 1, "top_nodes": ["These tales", "urban legends", "essay", "Hook Man", "supernatural or paranormal", "Urban Legends", "stories", "danger"]}
+{"doc": 2, "q": 3, "verdict": 1, "top_nodes": ["These tales", "urban legends", "essay", "stories", "Hook Man", "danger", "Urban Legends", "supernatural or paranormal"]}
+{"doc": 2, "q": 4, "verdict": 0, "top_nodes": ["urban legends", "essay", "stories", "These tales", "Hook Man", "danger", "supernatural or paranormal", "Urban Legends"]}
+{"doc": 2, "q": 5, "verdict": 0, "top_nodes": ["essay", "urban legends", "Hook Man", "These tales", "danger", "supernatural or paranormal", "Urban Legends", "stories"]}
+{"doc": 2, "q": 6, "verdict": 1, "top_nodes": ["urban legends", "supernatural or paranormal", "essay", "mysterious creatures", "Urban Legends", "Hook Man", "supernatural", "These tales"]}
+{"doc": 2, "q": 7, "verdict": 1, "top_nodes": ["These tales", "urban legends", "essay", "stories", "Hook Man", "Urban Legends", "oral tales", "danger"]}
+{"doc": 2, "q": 8, "verdict": 0, "top_nodes": ["Hook Man", "urban legends", "essay", "stories", "These tales", "danger", "supernatural or paranormal", "Urban Legends"]}
+{"doc": 2, "q": 9, "verdict": 0, "top_nodes": ["essay", "urban legends", "stories", "These tales", "Hook Man", "supernatural or paranormal", "danger", "Urban Legends"]}
+{"doc": 2, "q": 10, "verdict": 1, "top_nodes": ["Hook Man", "urban legends", "These tales", "essay", "danger", "mysterious creatures", "supernatural or paranormal", "hook"]}
+{"doc": 2, "q": 11, "verdict": 0, "top_nodes": ["young couple", "Hook Man", "strangers", "couple", "children", "car door", "unknown", "communication"]}
+{"doc": 2, "q": 12, "verdict": 0, "top_nodes": ["Hook Man", "escaped criminal", "hook", "These tales", "danger", "strangers", "urban legends", "stories"]}
+{"doc": 2, "q": 13, "verdict": 1, "top_nodes": ["urban legends", "supernatural or paranormal", "Hook Man", "essay", "danger", "mysterious creatures", "These tales", "stories"]}
+{"doc": 2, "q": 14, "verdict": 0, "top_nodes": ["urban legends", "essay", "Urban Legends", "Hook Man", "real or imagined", "supernatural or paranormal", "danger", "mysterious creatures"]}
+{"doc": 2, "q": 15, "verdict": 1, "top_nodes": ["stories", "danger", "essay", "urban legends", "Hook Man", "These tales", "supernatural or paranormal", "Urban Legends"]}
+{"doc": 3, "q": 1, "verdict": 1, "top_nodes": ["Artificial Intelligence (AI)", "AI", "facial recognition technology", "AI development", "AI technologies", "AI systems", "improved efficiency and productivity", "Ethical Dilemmas in AI Development"]}
+{"doc": 3, "q": 2, "verdict": 1, "top_nodes": ["Artificial Intelligence (AI)", "AI technologies", "improved efficiency and productivity", "AI", "AI development", "facial recognition technology", "bias", "privacy"]}
+{"doc": 3, "q": 3, "verdict": 1, "top_nodes": ["Ethical Dilemmas in AI Development", "Accountability", "ethical dilemmas", "ethical guidelines and regulations", "Artificial Intelligence (AI)", "inequality", "bias", "AI technologies"]}
+{"doc": 3, "q": 4, "verdict": 1, "top_nodes": ["Accountability", "ethical dilemmas", "Ethical Dilemmas in AI Development", "right to privacy", "ethical guidelines and regulations", "ethical principles", "privacy rights", "bias"]}
+{"doc": 3, "q": 5, "verdict": 1, "top_nodes": ["Accountability", "Ethical Dilemmas in AI Development", "privacy", "right to privacy", "AI development", "ethical dilemmas", "AI technologies", "Artificial Intelligence (AI)"]}
+{"doc": 3, "q": 6, "verdict": 1, "top_nodes": ["right to privacy", "concentration of power", "job displacement", "inequality", "facial recognition technology", "governments", "privacy rights", "privacy"]}
+{"doc": 3, "q": 7, "verdict": 1, "top_nodes": ["facial recognition technology", "right to privacy", "concentration of power", "governments", "inequality", "privacy rights", "privacy", "Accountability"]}
+{"doc": 3, "q": 8, "verdict": 1, "top_nodes": ["Accountability", "Ethical Dilemmas in AI Development", "bias", "biased", "ethical dilemmas", "AI development", "ethical guidelines and regulations", "Artificial Intelligence (AI)"]}
+{"doc": 3, "q": 9, "verdict": 1, "top_nodes": ["bias", "biased", "discriminatory outcomes", "biased algorithms", "race", "gender", "Accountability", "AI development"]}
+{"doc": 3, "q": 10, "verdict": 1, "top_nodes": ["bias", "fairness", "biased", "equity", "gender", "race", "decisions", "decision-making processes"]}
+{"doc": 3, "q": 11, "verdict": 1, "top_nodes": ["Accountability", "Ethical Dilemmas in AI Development", "accountability", "ethical dilemmas", "AI development", "Artificial Intelligence (AI)", "privacy", "bias"]}
+{"doc": 3, "q": 12, "verdict": 1, "top_nodes": ["Accountability", "Ethical Dilemmas in AI Development", "accountability", "bias", "Artificial Intelligence (AI)", "AI systems", "facial recognition technology", "privacy"]}
+{"doc": 3, "q": 13, "verdict": 1, "top_nodes": ["Accountability", "Ethical Dilemmas in AI Development", "transparency", "Lack of transparency", "privacy", "ethical dilemmas", "AI development", "bias"]}
+{"doc": 3, "q": 14, "verdict": 1, "top_nodes": ["Lack of transparency", "distrust", "transparency", "Accountability", "bias", "inequality", "Ethical Dilemmas in AI Development", "concentration of power"]}
+{"doc": 3, "q": 15, "verdict": 0, "top_nodes": ["transparency", "trust", "Lack of transparency", "accountability", "right to privacy", "facial recognition technology", "Accountability", "fairness"]}
+{"doc": 4, "q": 1, "verdict": 1, "top_nodes": ["Dinosaurs", "dinosaurs", "These magnificent creatures", "Age of Dinosaurs", "curiosity", "Tyrannosaurus rex", "scientists", "millions of years"]}
+{"doc": 4, "q": 2, "verdict": 1, "top_nodes": ["Dinosaurs", "Age of Dinosaurs", "dinosaurs", "ancient Earth", "Tyrannosaurus rex", "Earth's ancient past", "Brachiosaurus", "Mesozoic era"]}
+{"doc": 4, "q": 3, "verdict": 0, "top_nodes": ["Dinosaurs", "dinosaurs", "These magnificent creatures", "Age of Dinosaurs", "razor-sharp teeth", "scientists", "Mesozoic era", "curiosity"]}
+{"doc": 4, "q": 4, "verdict": 0, "top_nodes": ["Tyrannosaurus rex", "Dinosaurs", "razor-sharp teeth", "dinosaurs", "Age of Dinosaurs", "Brachiosaurus", "These magnificent creatures", "Mesozoic era"]}
+{"doc": 4, "q": 5, "verdict": 1, "top_nodes": ["Brachiosaurus", "Dinosaurs", "razor-sharp teeth", "dinosaurs", "Tyrannosaurus rex", "These magnificent creatures", "Age of Dinosaurs", "Mesozoic era"]}
+{"doc": 4, "q": 6, "verdict": 1, "top_nodes": ["dinosaurs", "Dinosaurs", "Age of Dinosaurs", "our understanding of the natural world", "Mesozoic era", "These magnificent creatures", "razor-sharp teeth", "scientists"]}
+{"doc": 4, "q": 7, "verdict": 1, "top_nodes": ["Dinosaurs", "dinosaurs", "These magnificent creatures", "Age of Dinosaurs", "adaptations", "Mesozoic era", "razor-sharp teeth", "ceratopsians"]}
+{"doc": 4, "q": 8, "verdict": 0, "top_nodes": ["razor-sharp teeth", "Dinosaurs", "dinosaurs", "Tyrannosaurus rex", "Brachiosaurus", "These magnificent creatures", "Age of Dinosaurs", "ceratopsians"]}
+{"doc": 4, "q": 9, "verdict": 1, "top_nodes": ["ceratopsians", "These magnificent creatures", "Dinosaurs", "Paleontologists", "razor-sharp teeth", "scientists", "Their", "curiosity"]}
+{"doc": 4, "q": 10, "verdict": 1, "top_nodes": ["Dinosaurs", "Age of Dinosaurs", "Mesozoic era", "Tyrannosaurus rex", "Brachiosaurus", "razor-sharp teeth", "dinosaurs", "ancient Earth"]}
+{"doc": 4, "q": 11, "verdict": 1, "top_nodes": ["Mesozoic era", "Dinosaurs", "Age of Dinosaurs", "ancient Earth", "dinosaurs", "razor-sharp teeth", "millions of years", "Tyrannosaurus rex"]}
+{"doc": 4, "q": 12, "verdict": 0, "top_nodes": ["Dinosaurs", "dinosaurs", "Age of Dinosaurs", "These magnificent creatures", "our understanding of the natural world", "ancient Earth", "razor-sharp teeth", "Mesozoic era"]}
+{"doc": 4, "q": 13, "verdict": 0, "top_nodes": ["dinosaurs", "Dinosaurs", "Age of Dinosaurs", "curiosity", "These magnificent creatures", "scientists", "Mesozoic era", "razor-sharp teeth"]}
+{"doc": 4, "q": 14, "verdict": 1, "top_nodes": ["dinosaurs", "Dinosaurs", "Age of Dinosaurs", "razor-sharp teeth", "These magnificent creatures", "Paleontologists", "scientists", "Jurassic Park"]}
+{"doc": 4, "q": 15, "verdict": 0, "top_nodes": ["dinosaurs", "Dinosaurs", "These magnificent creatures", "Age of Dinosaurs", "curiosity", "scientists", "razor-sharp teeth", "Tyrannosaurus rex"]}
+{"doc": 5, "q": 1, "verdict": 1, "top_nodes": ["video games", "games", "real-time action", "multiplayer gameplay", "Spacewar!", "Halo", "Super Mario Bros.", "PC gaming"]}
+{"doc": 5, "q": 2, "verdict": 0, "top_nodes": ["Pong", "Space Invaders", "These games", "PC gaming", "Spacewar!", "console gaming", "Halo", "Half-Life"]}
+{"doc": 5, "q": 3, "verdict": 1, "top_nodes": ["Fortnite", "Red Dead Redemption", "games", "Half-Life", "real-time action", "These games", "PC gaming", "video games"]}
+{"doc": 5, "q": 4, "verdict": 0, "top_nodes": ["Massachusetts Institute of Technology (MIT)", "Spacewar!", "16-bit", "8-bit", "Halo", "StarCraft", "PC gaming", "cloud gaming"]}
+{"doc": 5, "q": 5, "verdict": 1, "top_nodes": ["multiplayer gameplay", "Spacewar!", "real-time action", "PC gaming", "This game", "console gaming", "Halo", "Massachusetts Institute of Technology (MIT)"]}
+{"doc": 5, "q": 6, "verdict": 1, "top_nodes": ["arcade games", "Pong", "Space Invaders", "Pac-Man", "PC gaming", "arcade gaming", "games", "video games"]}
+{"doc": 5, "q": 7, "verdict": 0, "top_nodes": ["Atari 2600", "arcade games", "games", "Space Invaders", "real-time action", "Pong", "console gaming", "video games"]}
+{"doc": 5, "q": 8, "verdict": 1, "top_nodes": ["Super Mario Bros.", "games", "The Legend of Zelda", "These games", "Space Invaders", "Pong", "Pac-Man", "Diablo"]}
+{"doc": 5, "q": 9, "verdict": 0, "top_nodes": ["8-bit", "16-bit", "games", "PC gaming", "These games", "multiplayer gameplay", "video games", "real-time action"]}
+{"doc": 5, "q": 10, "verdict": 0, "top_nodes": ["Doom", "Quake", "games", "video games", "1990s", "These games", "PC gaming", "Diablo"]}
+{"doc": 5, "q": 11, "verdict": 0, "top_nodes": ["games", "video games", "PC gaming", "multiplayer gameplay", "cloud gaming", "real-time action", "gaming industry", "Pong"]}
+{"doc": 5, "q": 12, "verdict": 1, "top_nodes": ["video games", "games", "cloud gaming", "virtual reality (VR)", "PC gaming", "arcade games", "Pokémon Go", "augmented reality (AR)"]}
+{"doc": 5, "q": 13, "verdict": 1, "top_nodes": ["games", "cloud gaming", "gaming industry", "PC gaming", "console gaming", "video games", "This game", "Halo"]}
+{"doc": 5, "q": 14, "verdict": 1, "top_nodes": ["video games", "games", "interactive electronic games", "arcade games", "real-time action", "These games", "multiplayer gameplay", "cloud gaming"]}
+{"doc": 5, "q": 15, "verdict": 1, "top_nodes": ["video games", "games", "This game", "interactive electronic games", "PC gaming", "real-time action", "multiplayer gameplay", "These games"]}

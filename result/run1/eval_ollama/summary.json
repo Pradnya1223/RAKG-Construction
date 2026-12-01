@@ -1,0 +1,7 @@
+{
+  "docs_requested": 1,
+  "docs_fully_judged": 0,
+  "mean_accuracy_over_complete_docs": null,
+  "judge_model": "OllamaJudge:qwen2.5:3b",
+  "per_doc": {}
+}

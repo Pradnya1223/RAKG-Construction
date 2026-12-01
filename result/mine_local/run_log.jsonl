@@ -1,0 +1,5 @@
+{"doc": 1, "topic": "The Life Cycle of a Butterfly", "sim_threshold": 0.6, "max_pairs": 30, "status": "ok", "seconds": 56.9, "entities": 62, "relations": 36}
+{"doc": 2, "topic": "Urban Legends and Their Origins", "sim_threshold": 0.6, "max_pairs": 30, "status": "ok", "seconds": 376.9, "entities": 54, "relations": 25}
+{"doc": 3, "topic": "Ethical Dilemmas in AI Development", "sim_threshold": 0.6, "max_pairs": 30, "status": "ok", "seconds": 506.7, "entities": 63, "relations": 44}
+{"doc": 4, "topic": "Why Dinosaurs Fascinate Us", "sim_threshold": 0.6, "max_pairs": 30, "status": "ok", "seconds": 340.8, "entities": 34, "relations": 12}
+{"doc": 5, "topic": "The Evolution of Video Games", "sim_threshold": 0.6, "max_pairs": 30, "status": "ok", "seconds": 530.8, "entities": 63, "relations": 21}

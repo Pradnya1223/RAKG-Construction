@@ -1,0 +1,490 @@
+{
+  "topic": "The Evolution of Video Games",
+  "entities": [
+    {
+      "id": 1,
+      "name": "Video games",
+      "type": "Concept",
+      "description": "refers to electronic games"
+    },
+    {
+      "id": 2,
+      "name": "mid-20th century",
+      "type": "Time",
+      "description": "refers to the mid-20th century period"
+    },
+    {
+      "id": 3,
+      "name": "Pong",
+      "type": "game",
+      "description": ""
+    },
+    {
+      "id": 4,
+      "name": "Space Invaders",
+      "type": "game",
+      "description": ""
+    },
+    {
+      "id": 5,
+      "name": "Red Dead Redemption",
+      "type": "game",
+      "description": ""
+    },
+    {
+      "id": 6,
+      "name": "Fortnite",
+      "type": "game",
+      "description": ""
+    },
+    {
+      "id": 7,
+      "name": "arcade gaming",
+      "type": "concept",
+      "description": ""
+    },
+    {
+      "id": 8,
+      "name": "console gaming",
+      "type": "concept",
+      "description": ""
+    },
+    {
+      "id": 9,
+      "name": "PC gaming",
+      "type": "concept",
+      "description": ""
+    },
+    {
+      "id": 10,
+      "name": "technological advancements",
+      "type": "concept",
+      "description": ""
+    },
+    {
+      "id": 11,
+      "name": "1960s",
+      "type": "Time",
+      "description": "A decade in the 20th century A decade in the 20th century A period in the 20th century A decade in the 20th century"
+    },
+    {
+      "id": 12,
+      "name": "computer scientists",
+      "type": "Organization",
+      "description": "Scientists who specialize in computer science"
+    },
+    {
+      "id": 13,
+      "name": "engineers",
+      "type": "Organization",
+      "description": "People who design and build structures, machines, and systems"
+    },
+    {
+      "id": 14,
+      "name": "interactive electronic games",
+      "type": "Product",
+      "description": "Video games that allow players to interact with the game environment"
+    },
+    {
+      "id": 15,
+      "name": "Spacewar!",
+      "type": "Video Game",
+      "description": "One of the earliest video games"
+    },
+    {
+      "id": 16,
+      "name": "Massachusetts Institute of Technology (MIT)",
+      "type": "Educational Institution",
+      "description": "Developer of Spacewar! in 1962"
+    },
+    {
+      "id": 17,
+      "name": "This game",
+      "type": "Unknown",
+      "description": "This game laid the foundation for the future of gaming by introducing concepts such as multiplayer gameplay and real-time action."
+    },
+    {
+      "id": 18,
+      "name": "multiplayer gameplay",
+      "type": "Concept",
+      "description": "multiplayer gameplay was introduced by the game."
+    },
+    {
+      "id": 19,
+      "name": "real-time action",
+      "type": "Concept",
+      "description": "real-time action was introduced by the game."
+    },
+    {
+      "id": 20,
+      "name": "1970s",
+      "type": "TimePeriod",
+      "description": "A decade in the 20th century"
+    },
+    {
+      "id": 21,
+      "name": "arcade gaming",
+      "type": "ProductCategory",
+      "description": "A form of video game played in public facilities"
+    },
+    {
+      "id": 22,
+      "name": "Pong",
+      "type": "WorkOfArt",
+      "description": "A popular arcade game"
+    },
+    {
+      "id": 23,
+      "name": "Space Invaders",
+      "type": "WorkOfArt",
+      "description": "A popular arcade game"
+    },
+    {
+      "id": 24,
+      "name": "Pac-Man",
+      "type": "WorkOfArt",
+      "description": "A popular arcade game"
+    },
+    {
+      "id": 25,
+      "name": "cultural phenomena",
+      "type": "Concept",
+      "description": "Events or objects that have become widely known and admired"
+    },
+    {
+      "id": 26,
+      "name": "These games",
+      "type": "Other",
+      "description": ""
+    },
+    {
+      "id": 27,
+      "name": "arcade games",
+      "type": "product",
+      "description": ""
+    },
+    {
+      "id": 28,
+      "name": "Atari 2600",
+      "type": "product",
+      "description": ""
+    },
+    {
+      "id": 29,
+      "name": "1980s",
+      "type": "TimePeriod",
+      "description": "refers to the decade 1980"
+    },
+    {
+      "id": 30,
+      "name": "Super Mario Bros.",
+      "type": "WorkOfArt",
+      "description": "a video game"
+    },
+    {
+      "id": 31,
+      "name": "The Legend of Zelda",
+      "type": "WorkOfArt",
+      "description": "a video game"
+    },
+    {
+      "id": 32,
+      "name": "Tetris",
+      "type": "WorkOfArt",
+      "description": "a video game"
+    },
+    {
+      "id": 33,
+      "name": "These games",
+      "type": "Other",
+      "description": ""
+    },
+    {
+      "id": 34,
+      "name": "8-bit",
+      "type": "technology",
+      "description": ""
+    },
+    {
+      "id": 35,
+      "name": "16-bit",
+      "type": "technology",
+      "description": ""
+    },
+    {
+      "id": 36,
+      "name": "1990s",
+      "type": "TIME",
+      "description": "refers to the decade 1990"
+    },
+    {
+      "id": 37,
+      "name": "3D graphics",
+      "type": "TECHNOLOGY",
+      "description": "refers to three-dimensional graphics technology"
+    },
+    {
+      "id": 38,
+      "name": "CD-ROM technology",
+      "type": "TECHNOLOGY",
+      "description": "refers to Compact Disc Read-Only Memory technology"
+    },
+    {
+      "id": 39,
+      "name": "Doom",
+      "type": "WORK_OF_ART",
+      "description": "refers to a first-person shooter video game"
+    },
+    {
+      "id": 40,
+      "name": "Quake",
+      "type": "WORK_OF_ART",
+      "description": "refers to a first-person shooter video game"
+    },
+    {
+      "id": 41,
+      "name": "Final Fantasy VII",
+      "type": "WORK_OF_ART",
+      "description": "refers to a role-playing video game"
+    },
+    {
+      "id": 42,
+      "name": "games",
+      "type": "product",
+      "description": "These games pushed the boundaries of what was possible in terms of graphics, gameplay, and storytelling, setting a new benchmark for the industry. Games are becoming more sophisticated, realistic, and interconnected, offering players new ways to engage with their favorite franchises and immerse themselves in interactive storytelling experiences."
+    },
+    {
+      "id": 43,
+      "name": "StarCraft",
+      "type": "title",
+      "description": "a game title"
+    },
+    {
+      "id": 44,
+      "name": "Half-Life",
+      "type": "title",
+      "description": "a game title"
+    },
+    {
+      "id": 45,
+      "name": "Diablo",
+      "type": "title",
+      "description": "a game title"
+    },
+    {
+      "id": 46,
+      "name": "early 2000s",
+      "type": "TimePeriod",
+      "description": "refers to the period from the mid-1990s to the early 2000s"
+    },
+    {
+      "id": 47,
+      "name": "Xbox Live",
+      "type": "Product",
+      "description": "a service provided by Microsoft for online gaming on Xbox consoles"
+    },
+    {
+      "id": 48,
+      "name": "PlayStation Network",
+      "type": "Product",
+      "description": "a digital media and online gaming service provided by Sony Interactive Entertainment for PlayStation consoles"
+    },
+    {
+      "id": 49,
+      "name": "World of Warcraft",
+      "type": "Game",
+      "description": ""
+    },
+    {
+      "id": 50,
+      "name": "Halo",
+      "type": "Game",
+      "description": ""
+    },
+    {
+      "id": 51,
+      "name": "Call of Duty",
+      "type": "Game",
+      "description": ""
+    },
+    {
+      "id": 52,
+      "name": "gaming industry",
+      "type": "Organization",
+      "description": ""
+    },
+    {
+      "id": 53,
+      "name": "virtual reality (VR)",
+      "type": "Technology",
+      "description": ""
+    },
+    {
+      "id": 54,
+      "name": "augmented reality (AR)",
+      "type": "Technology",
+      "description": ""
+    },
+    {
+      "id": 55,
+      "name": "cloud gaming",
+      "type": "Technology",
+      "description": ""
+    },
+    {
+      "id": 56,
+      "name": "Oculus Rift",
+      "type": "product",
+      "description": "VR headset"
+    },
+    {
+      "id": 57,
+      "name": "PlayStation VR",
+      "type": "product",
+      "description": "VR headset"
+    },
+    {
+      "id": 58,
+      "name": "Pokémon Go",
+      "type": "product",
+      "description": "AR game"
+    },
+    {
+      "id": 59,
+      "name": "AI",
+      "type": "Technology",
+      "description": "Artificial Intelligence"
+    },
+    {
+      "id": 60,
+      "name": "machine learning",
+      "type": "Technology",
+      "description": "Machine Learning"
+    },
+    {
+      "id": 61,
+      "name": "blockchain technology",
+      "type": "Technology",
+      "description": "Blockchain Technology"
+    },
+    {
+      "id": 62,
+      "name": "industry",
+      "type": "entity",
+      "description": ""
+    },
+    {
+      "id": 63,
+      "name": "video games",
+      "type": "Technology",
+      "description": "video games are mentioned as a subject that will continue to push boundaries and offer experiences for players of all ages"
+    }
+  ],
+  "relations": [
+    {
+      "source": "arcade gaming",
+      "relation": "evolve into",
+      "target": "console gaming"
+    },
+    {
+      "source": "console gaming",
+      "relation": "evolve into",
+      "target": "PC gaming"
+    },
+    {
+      "source": "arcade gaming",
+      "relation": "impact",
+      "target": "technological advancements"
+    },
+    {
+      "source": "console gaming",
+      "relation": "impact",
+      "target": "technological advancements"
+    },
+    {
+      "source": "PC gaming",
+      "relation": "impact",
+      "target": "technological advancements"
+    },
+    {
+      "source": "computer scientists",
+      "relation": "used",
+      "target": "interactive electronic games"
+    },
+    {
+      "source": "engineers",
+      "relation": "used",
+      "target": "interactive electronic games"
+    },
+    {
+      "source": "Massachusetts Institute of Technology (MIT)",
+      "relation": "developed",
+      "target": "Spacewar!"
+    },
+    {
+      "source": "arcade games",
+      "relation": "paved way for",
+      "target": "Atari 2600"
+    },
+    {
+      "source": "The Legend of Zelda",
+      "relation": "released",
+      "target": "1980s"
+    },
+    {
+      "source": "Super Mario Bros.",
+      "relation": "released",
+      "target": "1980s"
+    },
+    {
+      "source": "Tetris",
+      "relation": "released",
+      "target": "1980s"
+    },
+    {
+      "source": "3D graphics",
+      "relation": "used-in",
+      "target": "Doom"
+    },
+    {
+      "source": "CD-ROM technology",
+      "relation": "used-in",
+      "target": "Doom"
+    },
+    {
+      "source": "3D graphics",
+      "relation": "used-in",
+      "target": "Quake"
+    },
+    {
+      "source": "CD-ROM technology",
+      "relation": "used-in",
+      "target": "Quake"
+    },
+    {
+      "source": "3D graphics",
+      "relation": "used-in",
+      "target": "Final Fantasy VII"
+    },
+    {
+      "source": "CD-ROM technology",
+      "relation": "used-in",
+      "target": "Final Fantasy VII"
+    },
+    {
+      "source": "gaming industry",
+      "relation": "use",
+      "target": "virtual reality (VR)"
+    },
+    {
+      "source": "gaming industry",
+      "relation": "use",
+      "target": "augmented reality (AR)"
+    },
+    {
+      "source": "gaming industry",
+      "relation": "use",
+      "target": "cloud gaming"
+    }
+  ]
+}
